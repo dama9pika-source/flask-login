@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create user</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/index.css')}}">
+</head>
+<body>
+    <div class="card">
+        <h3>Create user</h3>
+        <!-- Sendes med POST til addrec() i app.py, som lagrer brukeren i databasen -->
+        <form action="{{url_for('addrec')}}" method="POST">
+            Name<br>
+            <input type="text" name="un"><br>
+            Pwd<br>
+            <input type="password" name="pwd"><br>
+            <input type="submit" value="submit">
+        </form>
+        <div class="links">
+            <a href="{{url_for('index')}}">Back to login</a>
+        </div>
+    </div>
+</body>
+</html>

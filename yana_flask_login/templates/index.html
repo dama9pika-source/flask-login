@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!-- url_for('static', ...) lager riktig til filen i static/ -->
+    <link rel="stylesheet" href="{{url_for('static', filename='css/index.css')}}">
+</head>
+<body>
+    <div class="card">
+        <h1>Login</h1>
+        <!-- Skjemaet sendes med POST til funksjonen login() i app.py -->
+        <form action="{{url_for('login')}}" method="POST">
+            User:<br>
+            <!-- name="un" må være likt som request.form['un'] i app.py -->
+            <input type="text" name="un"><br>
+            Pwd:<br>
+            <input type="password" name="pwd"><br>
+            <input type="submit" value="Login">
+        </form>
+        <div class="links">
+            <a href="{{url_for('new_user')}}">Create new user</a><br>
+            <a href="{{url_for('list_users')}}">Display all users</a>
+        </div>
+    </div>
+</body>
+</html>

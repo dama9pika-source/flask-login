@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/index.css')}}">
+</head>
+<body>
+    <div class="card">
+        <h3>{{msg}}</h3>
+        <div class="links">
+            <a href="{{url_for('index')}}">Login</a> |
+            <a href="{{url_for('new_user')}}">Create new user</a>
+        </div>
+    </div>
+</body>
+</html>
